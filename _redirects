@@ -35,7 +35,9 @@
 /brookelynbrolly /our-team/brooklyn-brolly 301
 /lindseystauffer /our-team/lindsey-stauffer 301
 /meaganbrown /our-team/meagan-brown 301
-/charlotte-tooth /our-team/charlotte-tooth 301
+/charlotte-tooth /our-team/ 301
+# Charlotte Tooth left the clinic (Dec 2026) — her profile page now forwards to the team page
+/our-team/charlotte-tooth /our-team/ 301
 /lauraconncraig /our-team/laura-conn-craig 301
 /tif-henderson /our-team/tifila-henderson 301
 /tracy-schneider-steeves /our-team/tracy-schneider-steeves 301
