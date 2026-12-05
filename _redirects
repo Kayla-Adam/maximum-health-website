@@ -26,10 +26,13 @@
 /products / 301
 /osmosis-products / 301
 /packages-1 /services/ 301
+/product-page/seasonal-or-food-allergy-kickstart-package /services/traditional-chinese-medicine 301
+/product-page/* /services/ 301
 
 # Alternate homepages
 /copy-of-home / 301
 /copy-2-of-home / 301
+/home / 301
 
 # Team member pages
 /brookelynbrolly /our-team/brooklyn-brolly 301
@@ -50,10 +53,12 @@
 # Former team members → team page
 /maelagasiglia /our-team/ 301
 /eunice-mooney /our-team/ 301
+/jenny-schmidt-white /our-team/ 301
+/juan-rojas /our-team/ 301
 
 # Old promo/blog pages still in Google's index → relevant new pages
 /knotty-or-nice /services/ 301
 /knottyornice /services/ 301
 
-# Old blog posts → blog page
-/single-post/* /blog/ 301
+# Old blog posts → homepage (the blog is hidden until it has a first post)
+/single-post/* / 301
