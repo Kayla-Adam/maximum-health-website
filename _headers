@@ -26,3 +26,10 @@
 # for 10 min once the Cache Rule marks these eligible. SWR hides the refetch.
 /*
   Cache-Control: public, max-age=0, s-maxage=600, stale-while-revalidate=86400
+
+# The pages.dev copies (production + previews) must not compete with www.maximumhealth.ca in Google.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
