@@ -2400,7 +2400,15 @@ a:hover { color: var(--color-primary-dark); }
   .service-hero__image { max-width: 480px; margin: 0 auto; width: 100%; }
 }
 
-  </style>
+  /* Header: fit the menu on small laptops and tablets */
+@media (min-width: 769px) and (max-width: 1220px) {
+  .logo { flex-shrink: 0; }
+  .logo img { height: 30px; }
+  .nav { gap: 0; }
+  .nav__link { font-size: 0.85rem; padding-left: 6px; padding-right: 6px; }
+  .btn.header__cta { flex-shrink: 0; white-space: nowrap; margin-left: 6px; padding: 10px 14px; font-size: 0.85rem; }
+}
+</style>
   <title>Kayla Galeano, RMT | Massage Therapist, Maximum Health</title>
   <link rel="canonical" href="https://www.maximumhealth.ca/our-team/kayla-galeano">
   <meta name="description" content="Kayla Galeano is a Registered Massage Therapist at Maximum Health Massage Therapy Calgary in NW Calgary, offering holistic, recovery-focused massage to help you move and feel better.">  <script type="application/ld+json">
